@@ -4,6 +4,7 @@
 
 它的目标不是把教材、解答或推导誊进 Obsidian，而是让笔记留下真实的数学理解：知道一个结论为什么值得研究、证明的难点在哪里、一个构造为什么会被想到，以及这套方法以后还能用在什么地方。
 
+> 配套工作流：[教材蒸馏](教材蒸馏.md)——把外部教材 PDF（含扫描版）中的高价值正文与习题增量整理入库的 Agent 提示词。它在本规范之外补充了教材蒸馏的衔接规则、覆盖核账与终端审计要求。
 > 配套示例库：[Lee291413-Clover/obsidian-math-vault](https://github.com/Lee291413-Clover/obsidian-math-vault)。
 > **榜样笔记只认这一篇**：[Toeplitz定理：趋集中的加权平均保持极限](https://github.com/Lee291413-Clover/obsidian-math-vault/blob/main/01%20%E8%AF%BE%E7%A8%8B/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/02%20%E6%95%B0%E5%88%97%E4%B8%8E%E8%BF%AD%E4%BB%A3/02%20Toeplitz%20%E5%AE%9A%E7%90%86%E3%80%81%E5%8A%A0%E6%9D%83%E5%B9%B3%E5%9D%87%E4%B8%8E%E5%8D%B7%E7%A7%AF/Toeplitz%E5%AE%9A%E7%90%86%EF%BC%9A%E8%B6%8B%E9%9B%86%E4%B8%AD%E7%9A%84%E5%8A%A0%E6%9D%83%E5%B9%B3%E5%9D%87%E4%BF%9D%E6%8C%81%E6%9E%81%E9%99%90.md)。它是现行唯一的风格与写法参照；其他笔记不再并列为榜样。
 > 本页公开版只收录现行生效的写作要求，已去除个人路径、内部会话标识、模型评价与历史版本对照。
@@ -175,4 +176,4 @@ aliases:        # 可选
 
 ## 许可
 
-除另有说明外，本要求文本采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](LICENSE) 许可。欢迎在注明出处的前提下学习、改编与再利用。示例笔记库中的具体数学内容以该库说明为准。
+除另有说明外，本仓库的规范与提示词文本采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](LICENSE) 许可。欢迎在注明出处的前提下学习、改编与再利用。示例笔记库中的具体数学内容以该库说明为准。
